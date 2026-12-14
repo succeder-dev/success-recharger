@@ -1,0 +1,4 @@
+storeFile=signing/release.jks
+storePassword=REPLACE_WITH_STORE_PASSWORD
+keyAlias=success-recharger
+keyPassword=REPLACE_WITH_KEY_PASSWORD
